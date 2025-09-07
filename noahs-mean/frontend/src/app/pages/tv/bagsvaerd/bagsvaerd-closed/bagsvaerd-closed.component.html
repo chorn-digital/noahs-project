@@ -1,0 +1,195 @@
+<div class="main-display">
+  <!--  <div class="logo">-->
+  <!--    <img class="image-logo" src="{{image.logo}}" alt="noahs-logo">-->
+  <!--  </div>-->
+
+  <div class="trial-version">
+    TRIAL VERSION!
+  </div>
+
+  <div class="opening-times-container">
+
+    <div class="opening-times">
+
+      <div class="title" *ngIf="!isOpenDate">
+        <span class="title1">{{ message.closedBoard.temporary.title }}</span>
+        <span class="title2">{{ message.closedBoard.temporary.subTitle }}</span>
+      </div>
+
+      <div class="title" *ngIf="isOpenDate">
+        <span class="title1">{{ message.closedBoard.normal.title }}</span>
+        <span class="title2">{{ message.closedBoard.normal.subTitle }}</span>
+      </div>
+
+      <div class="day-container">
+
+        <!-- MON BEGIN -->
+        <div class="close-day-row" [ngClass]="{'active-day': isMon}" *ngIf="!isMonClosed">
+          <div class="close-day-name">{{ weekDayName.Monday.Danish.toUpperCase() }}</div>
+          <div class="close-day-time">
+            <div class="col">{{ state.app.mon.openHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.mon.openMin | number : '2.0' }}</div>
+            <div class="between">-</div>
+            <div class="col">{{ state.app.mon.closeHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.mon.closeMin | number : '2.0' }}</div>
+          </div>
+        </div>
+
+        <div class="close-day-row" [ngClass]="{'active-day': isMon}" *ngIf="isMonClosed">
+          <div class="close-day-name">{{ weekDayName.Monday.Danish.toUpperCase() }}</div>
+          <div class="weekend-status">
+            {{ message.closedBoard.weekend }}
+          </div>
+        </div>
+        <!-- MON END -->
+
+        <!-- TUE BEGIN -->
+        <div class="close-day-row" [ngClass]="{'active-day': isTue}" *ngIf="!isTueClosed">
+          <div class="close-day-name">{{ weekDayName.Tuesday.Danish.toUpperCase() }}</div>
+          <div class="close-day-time">
+            <div class="col">{{ state.app.tue.openHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.tue.openMin | number : '2.0' }}</div>
+            <div class="between">-</div>
+            <div class="col">{{ state.app.tue.closeHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.tue.closeMin | number : '2.0' }}</div>
+          </div>
+        </div>
+
+        <div class="close-day-row" [ngClass]="{'active-day': isTue}" *ngIf="isTueClosed">
+          <div class="close-day-name">{{ weekDayName.Tuesday.Danish.toUpperCase() }}</div>
+          <div class="weekend-status">
+            {{ message.closedBoard.weekend }}
+          </div>
+        </div>
+        <!-- TUE END -->
+
+        <!-- WED BEGIN -->
+        <div class="close-day-row" [ngClass]="{'active-day': isWed}" *ngIf="!isWedClosed">
+          <div class="close-day-name">{{ weekDayName.Wednesday.Danish.toUpperCase() }}</div>
+          <div class="close-day-time">
+            <div class="col">{{ state.app.wed.openHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.wed.openMin | number : '2.0' }}</div>
+            <div class="between">-</div>
+            <div class="col">{{ state.app.wed.closeHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.wed.closeMin | number : '2.0' }}</div>
+          </div>
+        </div>
+
+        <div class="close-day-row" [ngClass]="{'active-day': isWed}" *ngIf="isWedClosed">
+          <div class="close-day-name">{{ weekDayName.Wednesday.Danish.toUpperCase() }}</div>
+          <div class="weekend-status">
+            {{ message.closedBoard.weekend }}
+          </div>
+        </div>
+        <!-- WED END -->
+
+        <!-- THU BEGIN -->
+        <div class="close-day-row" [ngClass]="{'active-day': isThu}" *ngIf="!isThuClosed">
+          <div class="close-day-name">{{ weekDayName.Thursday.Danish.toUpperCase() }}</div>
+          <div class="close-day-time">
+            <div class="col">{{ state.app.thu.openHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.thu.openMin | number : '2.0' }}</div>
+            <div class="between">-</div>
+            <div class="col">{{ state.app.thu.closeHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.thu.closeMin | number : '2.0' }}</div>
+          </div>
+        </div>
+
+        <div class="close-day-row" [ngClass]="{'active-day': isThu}" *ngIf="isThuClosed">
+          <div class="close-day-name">{{ weekDayName.Thursday.Danish.toUpperCase() }}</div>
+          <div class="weekend-status">
+            {{ message.closedBoard.weekend }}
+          </div>
+        </div>
+        <!-- THU END -->
+
+        <!-- FRI BEGIN -->
+        <div class="close-day-row" [ngClass]="{'active-day': isFri}" *ngIf="!isFriClosed">
+          <div class="close-day-name">{{ weekDayName.Friday.Danish.toUpperCase() }}</div>
+          <div class="close-day-time">
+            <div class="col">{{ state.app.fri.openHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.fri.openMin | number : '2.0' }}</div>
+            <div class="between">-</div>
+            <div class="col">{{ state.app.fri.closeHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.fri.closeMin | number : '2.0' }}</div>
+          </div>
+        </div>
+
+        <div class="close-day-row" [ngClass]="{'active-day': isFri}" *ngIf="isFriClosed">
+          <div class="close-day-name">{{ weekDayName.Friday.Danish.toUpperCase() }}</div>
+          <div class="weekend-status">
+            {{ message.closedBoard.weekend }}
+          </div>
+        </div>
+        <!-- FRI END -->
+
+        <!-- SAT BEGIN -->
+        <div class="close-day-row" [ngClass]="{'active-day': isSat}" *ngIf="!isSatClosed">
+          <div class="close-day-name">{{ weekDayName.Saturday.Danish.toUpperCase() }}</div>
+          <div class="close-day-time">
+            <div class="col">{{ state.app.sat.openHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.sat.openMin | number : '2.0' }}</div>
+            <div class="between">-</div>
+            <div class="col">{{ state.app.sat.closeHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.sat.closeMin | number : '2.0' }}</div>
+          </div>
+        </div>
+
+        <div class="close-day-row" [ngClass]="{'active-day': isSat}" *ngIf="isSatClosed">
+          <div class="close-day-name">{{ weekDayName.Saturday.Danish.toUpperCase() }}</div>
+          <div class="weekend-status">
+            {{ message.closedBoard.weekend }}
+          </div>
+        </div>
+        <!-- SAT END -->
+
+        <!-- SUN BEGIN -->
+        <div class="close-day-row" [ngClass]="{'active-day': isSun}" *ngIf="!isSunClosed">
+          <div class="close-day-name">{{ weekDayName.Sunday.Danish.toUpperCase() }}</div>
+          <div class="close-day-time">
+            <div class="col">{{ state.app.sun.openHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.sun.openMin | number : '2.0' }}</div>
+            <div class="between">-</div>
+            <div class="col">{{ state.app.sun.closeHour | number : '2.0' }}</div>
+            <div class="colon">:</div>
+            <div class="col">{{ state.app.sun.closeMin | number : '2.0' }}</div>
+          </div>
+        </div>
+
+        <div class="close-day-row" [ngClass]="{'active-day': isSun}" *ngIf="isSunClosed">
+          <div class="close-day-name">{{ weekDayName.Sunday.Danish.toUpperCase() }}</div>
+          <div class="weekend-status">
+            {{ message.closedBoard.weekend }}
+          </div>
+        </div>
+        <!-- SUN END -->
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+<!--  <div class="custom-text">-->
+<!--    <div class="custom-text1">-->
+<!--      {{ kitchenMessage.afterClosed1 }}-->
+<!--    </div>-->
+<!--    <div class="hr"></div>-->
+<!--    <div class="custom-text2">-->
+<!--      {{ kitchenMessage.afterClosed2 }}-->
+<!--    </div>-->
+<!--  </div>-->
+</div>

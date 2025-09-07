@@ -1,0 +1,49 @@
+<div class="content">
+  <div class="waiting-time-container">
+    <div>
+      <h1 class="title">{{MESSAGE.estimatedWaitingTime.Danish}}</h1>
+      <app-waiting-time-progress-bar></app-waiting-time-progress-bar>
+    </div>
+
+    <div class="location">
+      <h1>
+        Location: {{state.app.location.locationName}}
+      </h1>
+      <div>
+        <button class="button button-on-tv" (click)="onTV()">ON-TV</button>
+        <button class="button button-log-out" (click)="logout()">Log Out</button>
+      </div>
+    </div>
+  </div>
+  <div class="hr"></div>
+  <div>
+    <div class="opening-times-container">
+      <div class="opening-times">
+        <div class="title">
+          <h1>{{message.openingTimes.Danish}}</h1>
+        </div>
+        <div class="day-container">
+          <app-day-row-time-state-title></app-day-row-time-state-title>
+          <app-day-row-monday></app-day-row-monday>
+          <app-day-row-tue></app-day-row-tue>
+          <app-day-row-wed></app-day-row-wed>
+          <app-day-row-thu></app-day-row-thu>
+          <app-day-row-fri></app-day-row-fri>
+          <app-day-row-sat></app-day-row-sat>
+          <app-day-row-sun></app-day-row-sun>
+        </div>
+      </div>
+    </div>
+    <div class="information">
+      <p>
+        1. {{message.restaurantIsAboutToClose.Danish}} (xx:xx).
+      </p>
+      <p>
+        2. {{message.restaurantIsNowClose.Danish}}
+      </p>
+      <p>
+        3. {{message.restaurantClosed.Danish}}
+      </p>
+    </div>
+  </div>
+</div>

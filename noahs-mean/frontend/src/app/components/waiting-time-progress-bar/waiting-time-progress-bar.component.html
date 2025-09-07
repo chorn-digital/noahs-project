@@ -1,0 +1,18 @@
+<mat-card class="example-card" *ngIf="initial">
+  <mat-card-content>
+    <h1 *ngIf="initial">{{estimateTime}} min</h1>
+
+    <mat-slider class="example-margin">
+      <input type="range" [(ngModel)]="value" matSliderThumb (change)="changeEstimateTime()">
+    </mat-slider>
+
+    <section class="example-section" *ngIf="mode === 'buffer'">
+      <mat-slider class="example-margin">
+        <input type="range" [(ngModel)]="MAX" matSliderThumb>
+      </mat-slider>
+    </section>
+
+    <h1>Current Time: {{state.app.waitingTime.min}}</h1>
+
+  </mat-card-content>
+</mat-card>

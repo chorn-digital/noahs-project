@@ -1,0 +1,174 @@
+.day-row {
+  display: flex;
+  height: 30px;
+  margin-left: 10px;
+  padding-bottom: 10px;
+  padding-right: 10px;
+  border-radius: 8px;
+  padding-left: 20px;
+
+  .day-name {
+    width: 33%;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 5px;
+    margin-right: 15px;
+    text-align: left;
+    font-size: 18pt;
+  }
+
+  .day-time-container {
+    width: 33%;
+    display: flex;
+
+    .open-time {
+      width: 120px;
+      color: white;
+      padding-bottom: 5px;
+
+      .hour-select {
+        font-family: 'Montserrat-ExtraBold', serif;
+        color: white;
+        width: 50px;
+        font-size: 18pt;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        text-align: center;
+        border: none;
+        background-color: transparent;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        text-indent: 1px;
+        text-overflow: '';
+
+        .hour-option {
+          padding-top: 5px;
+          padding-bottom: 5px;
+          background-color: #005f75;
+        }
+      }
+
+      .colon {
+        font-size: 18pt;
+        padding-top: 5px;
+      }
+
+      .min-select {
+        font-family: 'Montserrat-ExtraBold', serif;
+        color: white;
+        width: 50px;
+        font-size: 18pt;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        text-align: center;
+        border: none;
+        background-color: transparent;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        text-indent: 1px;
+        text-overflow: '';
+
+        .min-option {
+          padding-top: 5px;
+          padding-bottom: 5px;
+          background-color: #005f75;
+        }
+      }
+    }
+
+    .close-time {
+      width: 120px;
+      padding-bottom: 5px;
+
+      .hour-select {
+        font-family: 'Montserrat-ExtraBold', serif;
+        color: white;
+        width: 50px;
+        font-size: 18pt;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        text-align: center;
+        border: none;
+        background-color: transparent;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        text-indent: 1px;
+        text-overflow: '';
+
+        .hour-option {
+          padding-top: 5px;
+          padding-bottom: 5px;
+          background-color: #005f75;
+        }
+      }
+
+      .colon {
+        font-size: 18pt;
+      }
+
+      .min-select {
+        font-family: 'Montserrat-ExtraBold', serif;
+        color: white;
+        width: 50px;
+        font-size: 18pt;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        text-align: center;
+        border: none;
+        background-color: transparent;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        text-indent: 1px;
+        text-overflow: '';
+
+        .min-option {
+          padding-top: 5px;
+          padding-bottom: 5px;
+          background-color: #005f75;
+        }
+      }
+    }
+  }
+}
+
+.hyphen {
+  padding-top: 10px;
+  font-size: 20pt;
+}
+
+.time-state-container {
+  width: 33%;
+  display: flex;
+  //margin-left: 30px;
+}
+
+.time-state {
+  width: 100px;
+  font-family: 'Montserrat-ExtraBold', serif;
+  color: yellow;
+  font-size: 18pt;
+  padding: 10px 5px;
+}
+
+.time1 {
+  font-size: 14pt;
+  display: flex;
+  width: 100%;
+  color: yellow;
+  padding-top: 10px;
+  padding-left: 5%;
+}
+
+.time-col {
+  width: 33%;
+}
+
+.time-colon {
+  width: 20% !important;
+  padding-left: 3px;
+  //padding-right: 2px;
+}
+
+.active-day {
+  background-color: #005f76;
+}

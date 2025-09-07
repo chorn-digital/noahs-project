@@ -1,0 +1,37 @@
+<div class="content" *ngIf="!kitchenMessage.bClosed">
+
+  <div class="main-display">
+    <div class="waiting-time">
+      <!--      <div class="waiting-time-item">{{ message.estimatedWaitingTime.Danish }}</div>-->
+      <!--      <div class="time">{{ state.app.waitingTime.min }} MINS</div>-->
+      <div class="waiting-time-item-trial-version">TRIAL VERSION !</div>
+    </div>
+
+    <div class="iframe-container" *ngIf="isActiveLink === undefined">
+      <div class="pos-initial">REFRESHING</div>
+    </div>
+
+    <div class="iframe-container" *ngIf="!isActiveLink && isActiveLink !== undefined">
+      <div class="pos-server-down">PLEASE WAIT ...</div>
+    </div>
+
+    <div class="iframe-container" *ngIf="isActiveLink">
+      <iframe class="orb" height="1500px" width="100%" [src]="urlPosSafe" frameborder="0"></iframe>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="custom-text" *ngIf="kitchenMessage.bDisplay">
+      {{ kitchenMessage.message }}
+    </div>
+    <div class="custom-text" *ngIf="!kitchenMessage.bDisplay">
+
+    </div>
+    <!--    <div class="logo">-->
+    <!--      <a [routerLink]="pages.estimatedTime">-->
+    <!--        <img class="image-logo" src="{{image.logo}}" alt="noahs-logo">-->
+    <!--      </a>-->
+    <!--    </div>-->
+  </div>
+
+</div>

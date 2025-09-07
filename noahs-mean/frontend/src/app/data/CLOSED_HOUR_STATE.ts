@@ -1,0 +1,6 @@
+export const CLOSED_HOUR_STATE = {
+  ABOUT_TO_CLOSE: 0,
+  IS_NODE_CLOSE: 1,
+  CLOSED_MORE_THAN_15: 2,
+  DEFAULTS: -1
+}

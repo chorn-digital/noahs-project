@@ -1,0 +1,60 @@
+<div class="day-row" [ngClass]="{'active-day':isTodayActive}">
+  <div class="day-name">
+    {{weekDayName.Wednesday.Danish}}
+  </div>
+  <div class="day-time-container">
+    <div class="open-time">
+      <select name="hour-select" class="hour-select"
+              [ngModel]="openHour"
+              (change)="changeOpenHour($event)">
+        <option value="{{hour}}" class="hour-option"
+                *ngFor="let hour of time.hours">{{hour| number:'2.0'}}
+        </option>
+      </select>
+      <span class="colon">:</span>
+      <select name="min-select" class="min-select"
+              [ngModel]="openMin"
+              (change)="changeOpenMin($event)">
+        <option value="{{min}}" class="min-option"
+                *ngFor="let min of time.minutes">{{min| number:'2.0'}}
+        </option>
+      </select>
+    </div>
+    <div class="hyphen"> -</div>
+    <div class="close-time">
+      <select name="hour-select" class="hour-select"
+              [ngModel]="closeHour"
+              (change)="changeCloseHour($event)">
+        <option value="{{hour}}" class="hour-option"
+                *ngFor="let hour of time.hours">{{hour| number:'2.0'}}
+        </option>
+      </select>
+      <span class="colon">:</span>
+      <select name="min-select" class="min-select"
+              [ngModel]="closeMin"
+              (change)="changeCloseMin($event)">
+        <option value="{{min}}" class="min-option"
+                *ngFor="let min of time.minutes">{{min| number:'2.0'}}
+        </option>
+      </select>
+    </div>
+  </div>
+
+  <div class="time-state-container">
+    <div class="time1">
+      <div class="time-col">{{time1.hour | number: '2.0'}}</div>
+      <div class="time-col time-colon">:</div>
+      <div class="time-col">{{time1.min | number: '2.0'}}</div>
+    </div>
+    <div class="time1">
+      <div class="time-col">{{time2.hour | number: '2.0'}}</div>
+      <div class="time-col time-colon">:</div>
+      <div class="time-col">{{time2.min | number: '2.0'}}</div>
+    </div>
+    <div class="time1">
+      <div class="time-col">{{time3.hour | number: '2.0'}}</div>
+      <div class="time-col time-colon">:</div>
+      <div class="time-col">{{time3.min | number: '2.0'}}</div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,265 @@
+.content {
+  font-family: 'Montserrat-ExtraBold', serif;
+  height: 150vh;
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+  width: 100%;
+}
+
+.waiting-time-container {
+  width: 80%;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.title {
+  font-family: 'Montserrat-ExtraBold', serif;
+}
+
+.save-button-container {
+  margin-top: 10px;
+}
+
+.second-button {
+  margin-top: 20px;
+  padding-bottom: 30px;
+}
+
+.button {
+  background-color: #f14626;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.button:hover {
+  cursor: pointer;
+}
+
+.current-time {
+  font-family: 'Montserrat-ExtraBold', serif;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.location {
+}
+
+.change-location {
+  margin-left: 30px;
+}
+
+.tv {
+  margin-left: 50px;
+}
+
+.tv:hover {
+  cursor: pointer;
+}
+
+.opening-times-container {
+  width: 80%;
+  margin-left: 8%;
+  border: solid 3px white;
+  border-radius: 30px;
+}
+
+.opening-times {
+  font-family: 'Montserrat-ExtraBold', serif;
+  padding: 30px 20px;
+
+  .title, h1 {
+    font-family: 'Montserrat-ExtraBold', serif;
+    font-size: 24pt;
+  }
+}
+
+.bottom-line {
+  display: flex;
+  margin-left: 5%;
+}
+
+.we-are-close {
+  width: 20%;
+  font-size: 20pt;
+  line-height: normal;
+  padding: 20px;
+}
+
+.vertical-line {
+  border-left: solid 3px white;
+  height: 65px;
+  margin-top: 25px;
+}
+
+.contact-team {
+  font-size: 14pt;
+  margin-top: 30px;
+  width: 70%;
+  text-align: left;
+  line-height: normal;
+  margin-left: 20px;
+}
+
+.button-on-tv {
+  margin: 0 20px 20px 20px;
+}
+
+.button-log-out {
+  margin: 0 20px 20px 20px;
+}
+
+.hr {
+  border-bottom: solid 5px black;
+  margin-bottom: 20px;
+}
+
+.kitchen-alert {
+  font-size: 14pt;
+  color: yellow;
+  margin-top: 10px;
+  line-height: normal;
+}
+
+@media (min-width: 700px) {
+  .waiting-time-container {
+    width: 60%;
+    margin-left: 16%;
+  }
+
+  .app-waiting-time-container {
+    margin-left: 25%;
+  }
+
+  .opening-times-container {
+    //margin-left: 10%;
+  }
+
+  .bottom-line {
+    margin-top: 0;
+  }
+
+  .we-are-close {
+    width: 20%;
+    font-size: 16pt;
+    padding-right: 10px;
+    margin-left: 18px;
+    color: #005f76;
+  }
+
+  .vertical-line {
+    border-left: solid 3px #8bb5c0;
+    height: 60px;
+    margin-top: 22px;
+  }
+
+  .contact-team {
+    font-size: 10pt;
+    margin-top: 40px;
+    width: 70%;
+    text-align: left;
+    line-height: normal;
+    margin-left: 20px;
+    color: #005f76;
+  }
+}
+
+@media (min-width: 820px) {
+
+  .app-waiting-time-container {
+    margin-left: 28%;
+  }
+
+  .bottom-line {
+    margin-top: 20px;
+  }
+
+  .we-are-close {
+    width: 20%;
+    font-size: 20pt;
+    padding-right: 10px;
+    margin-left: 18px;
+    color: #005f76;
+  }
+
+  .vertical-line {
+    border-left: solid 3px #8bb5c0;
+    height: 60px;
+    margin-top: 22px;
+  }
+
+  .contact-team {
+    font-size: 10pt;
+    margin-top: 50px;
+    width: 70%;
+    text-align: left;
+    line-height: normal;
+    margin-left: 20px;
+    color: #005f76;
+  }
+}
+
+@media (min-width: 1366px) {
+
+  .waiting-time-container {
+    width: 60%;
+    margin-left: 20%;
+  }
+
+  .app-waiting-time-container {
+    margin-left: unset;
+  }
+
+  .opening-times-container {
+    width: 60%;
+    margin-left: 20%;
+  }
+
+  .day-container {
+    margin-left: unset;
+    margin-top: 20px;
+  }
+
+  .bottom-line {
+    margin-top: 20px;
+    margin-left: 18%;
+    color: #005f76;
+  }
+
+  .we-are-close {
+    width: 15%;
+    font-size: 25pt;
+    padding-right: 10px;
+    color: #005f76;
+  }
+
+  .vertical-line {
+    border-left: solid 3px #005f76;
+    height: 65px;
+    margin-top: 28px;
+    color: #005f76;
+  }
+
+  .contact-team {
+    font-size: 15pt;
+    margin-top: 45px;
+    width: 60%;
+    text-align: left;
+    line-height: normal;
+    margin-left: 20px;
+    color: #005f76;
+  }
+}
+
+.information {
+  color: yellow;
+  text-align: center;
+  margin: 20px;
+  font-size: 14pt;
+}

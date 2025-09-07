@@ -1,0 +1,138 @@
+.main-display {
+  font-family: 'Montserrat-ExtraBold', serif;
+  font-size: 12pt;
+  padding-top: 20px;
+
+  .logo {
+    text-align: center;
+    padding-left: 30px;
+
+    .image-logo {
+      width: 500px;
+    }
+  }
+
+  .opening-times-container {
+    width: 80%;
+    height: 55vh;
+    margin-left: 10%;
+    border: solid 5px white;
+    border-radius: 50px;
+    margin-top: 20px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background: rgba(204, 204, 204, 0.3);
+
+    .circle-container {
+      margin-top: -150px;
+
+      .circle-img {
+        margin-left: 92%;
+        width: 250px;
+      }
+    }
+
+    .opening-times {
+      margin-top: -100px;
+      font-family: 'Montserrat-ExtraBold', serif;
+      padding: 30px 20px;
+
+      .title, h1 {
+        font-size: 45pt;
+        text-align: center;
+        color: #ffffff;
+        margin-bottom: 20px;
+
+        .title1 {
+          font-family: 'Montserrat-ExtraBold', serif;
+        }
+
+        .title2 {
+          font-family: 'Montserrat-Medium', serif;
+          margin-left: 20px;
+        }
+      }
+
+      .day-container {
+        padding-left: 0;
+        margin-top: 60px;
+
+        .close-day-row {
+          display: flex;
+          color: white;
+          font-size: 35pt;
+          line-height: normal;
+          padding-left: 80px;
+
+          .close-day-name {
+            width: 68%;
+          }
+
+          .close-day-time {
+            width: 32%;
+            display: flex;
+
+            .col {
+              width: 30px;
+              margin: 2px;
+              padding-left: 0;
+              padding-right: 30px;
+              text-align: left;
+            }
+
+            .between {
+              width: 50px;
+              text-align: center !important;
+            }
+
+            .colon {
+              width: 10px;
+              padding-left: 10px;
+              padding-right: 10px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.active-day {
+  background-color: #005f75;
+  border-radius: 20px;
+}
+
+.footer {
+  width: 80%;
+  margin-left: 10%;
+  padding-top: 50px;
+  background-color: transparent;
+  line-height: normal;
+
+  .custom-text {
+    height: 100px;
+    color: #005f75;
+    font-weight: bolder;
+    line-height: normal;
+    display: flex;
+
+    .custom-text1 {
+      font-family: 'Montserrat-ExtraBold', serif;
+      line-height: normal;
+      font-size: 35pt;
+      width: 30%;
+      padding-top: 20px;
+      margin-left: 20px;
+    }
+
+    .custom-text2 {
+      font-family: 'Montserrat-Medium', serif;
+      line-height: normal;
+      font-size: 28pt;
+      font-weight: bolder;
+      border-left: solid 3px #005f75;
+      padding-left: 80px;
+      padding-top: 25px;
+    }
+  }
+}

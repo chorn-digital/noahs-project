@@ -1,0 +1,48 @@
+.example-section {
+  display: flex;
+  align-content: center;
+  align-items: center;
+  height: 60px;
+}
+
+.example-margin {
+  margin: 0 10px;
+}
+
+.example-card {
+  margin-bottom: 10px;
+}
+
+mat-card {
+  background: transparent;
+  box-shadow: unset;
+}
+
+mat-card-content {
+  h1, h2 {
+    margin: 10px;
+    color: white;
+  }
+}
+
+mat-slider {
+  width: 50% !important;
+}
+
+mat-card-content {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+
+  .mat-mdc-slider.mat-primary {
+    --mdc-slider-handle-color: white;
+    --mdc-slider-focus-handle-color: white;
+    --mdc-slider-hover-handle-color: white;
+    --mdc-slider-active-track-color: white;
+    --mdc-slider-inactive-track-color: white;
+    --mdc-slider-with-tick-marks-active-container-color: #f14626;
+    --mdc-slider-with-tick-marks-inactive-container-color: white;
+    --mat-mdc-slider-ripple-color: white;
+    --mat-mdc-slider-hover-ripple-color: rgba(63, 81, 181, 0.05);
+    --mat-mdc-slider-focus-ripple-color: rgba(63, 81, 181, 0.2);
+  }
+}

@@ -1,0 +1,8 @@
+<div class="content">
+  <mat-radio-group [(ngModel)]="color">
+    <mat-radio-button class="example-margin" value="primary"
+                      *ngFor="let location of locations">
+      {{location.locationName}}
+    </mat-radio-button>
+  </mat-radio-group>
+</div>

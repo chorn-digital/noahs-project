@@ -1,0 +1,28 @@
+<div class="content">
+
+  <div>
+    <img class="logo" src="{{images.logo}}">
+  </div>
+
+  <div class="modal-content container">
+
+    <div class="radio-container">
+      <mat-radio-group [(ngModel)]="color">
+        <mat-radio-button value="{{location}}"
+                          (click)="selectionLocation(location)"
+                          *ngFor="let location of locations">
+          {{location.locationName}}
+        </mat-radio-button>
+      </mat-radio-group>
+    </div>
+
+    <div class="password-container">
+      <input type="password" placeholder="Enter Password" [(ngModel)]="password" required>
+      <button type="submit" (click)="login()">Login</button>
+    </div>
+
+    <div class="alert" *ngIf="state.app.login!=null && password!=null">
+      Wrong Password!!!
+    </div>
+  </div>
+</div>

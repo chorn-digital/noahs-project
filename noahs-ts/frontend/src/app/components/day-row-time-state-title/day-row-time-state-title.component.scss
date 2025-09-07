@@ -1,0 +1,40 @@
+.day-row {
+  display: flex;
+}
+
+.day-name {
+  width: 33%;
+}
+
+.day-time-container {
+  width: 33%;
+}
+
+.time-state-container {
+  width: 33%;
+  display: flex;
+  margin-left: 30px;
+}
+
+.time-state {
+  color: black;
+  width: 100%;
+  font-family: 'Montserrat-ExtraBold', serif;
+  font-size: 16pt;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: yellow;
+  margin: 5px;
+}
+
+.time1 {
+  margin-left: 0 !important;
+}
+
+.time2 {
+  margin-left: 0 !important;
+}
+
+.time3 {
+  margin-left: 0 !important;
+}

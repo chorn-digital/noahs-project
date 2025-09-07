@@ -1,0 +1,73 @@
+<div class="time-container">
+    <div class="time-row">
+<!--        <div class="hour-box hour-box">-->
+<!--            <span *ngIf="isPositive(state.app.waitingTime.hour, 2)">-->
+<!--                {{state.app.waitingTime.hour - 2 | number: '2.0'}}-->
+<!--            </span>-->
+<!--        </div>-->
+        <div class="min-box">
+            <span *ngIf="isPositive(state.app.waitingTime.min, 2)">
+                {{state.app.waitingTime.min - 2 | number: '2.0'}}
+            </span>
+        </div>
+    </div>
+    <div class="time-row">
+<!--        <div class="hour-box hour-box">-->
+<!--            <span *ngIf="isPositive(state.app.waitingTime.hour, 1)">-->
+<!--                {{state.app.waitingTime.hour - 1 | number: '2.0'}}-->
+<!--            </span>-->
+<!--        </div>-->
+        <div class="min-box">
+            <span *ngIf="isPositive(state.app.waitingTime.min, 1)">
+                {{state.app.waitingTime.min - 1 | number: '2.0'}}
+            </span>
+        </div>
+    </div>
+    <div class="time-row">
+<!--        <div class="hour-box hour-box-active">-->
+<!--            <select name="hour-select" class="hour-select"-->
+<!--                    [ngModel]="waitingHour"-->
+<!--                    (change)="changeHour($event)">-->
+<!--                <option value="{{hour}}"-->
+<!--                        class="hour-option"-->
+<!--                        *ngFor="let hour of time.hours">{{hour| number:'2.0'}}-->
+<!--                </option>-->
+<!--            </select>-->
+<!--            <span>hour</span>-->
+<!--        </div>-->
+        <div class="min-box min-box-active">
+            <select name="hour-select" class="hour-select"
+                    [ngModel]="waitingMin"
+                    (change)="changeMin($event)">
+                <option value="{{min}}" class="hour-option"
+                        *ngFor="let min of time.waitingTimes">{{min| number:'2.0'}}
+                </option>
+            </select>
+            <span>min</span>
+        </div>
+    </div>
+    <div class="time-row">
+<!--        <div class="hour-box hour-box">-->
+<!--            <span *ngIf="isHour(state.app.waitingTime.hour, 1)">-->
+<!--                {{state.app.waitingTime.hour + 1 | number: '2.0'}}-->
+<!--            </span>-->
+<!--        </div>-->
+        <div class="min-box">
+            <span *ngIf="isMinute(state.app.waitingTime.min, 1)">
+                {{state.app.waitingTime.min + 1 | number: '2.0'}}
+            </span>
+        </div>
+    </div>
+    <div class="time-row">
+<!--        <div class="hour-box hour-box">-->
+<!--            <span *ngIf="isHour(state.app.waitingTime.hour, 2)">-->
+<!--                {{state.app.waitingTime.hour + 2 | number: '2.0'}}-->
+<!--            </span>-->
+<!--        </div>-->
+        <div class="min-box">
+            <span *ngIf="isMinute(state.app.waitingTime.min, 2)">
+                {{state.app.waitingTime.min + 2 | number: '2.0'}}
+            </span>
+        </div>
+    </div>
+</div>
